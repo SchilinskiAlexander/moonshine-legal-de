@@ -7,6 +7,8 @@ With the MoonShine shop (`schilinskialexander/moonshine-shop`) it additionally p
 legal texts on the order confirmation.
 Without the shop, legal texts, admin and footer links remain usable, e.g. for a company website.
 
+![moonshine-legal-de: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-legal-de/main/docs/images/legal-de.png)
+
 ## Features
 
 - **Legal texts** legal notice, privacy policy, terms and conditions, withdrawal policy, shipping methods:

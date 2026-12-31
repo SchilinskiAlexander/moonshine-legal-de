@@ -7,6 +7,8 @@ Mit dem MoonShine-Shop (`schilinskialexander/moonshine-shop`) zusätzlich Checko
 Rechtstexte an der Bestellbestätigung.
 Ohne Shop bleiben Rechtstexte, Admin und Footer-Links nutzbar, z. B. für eine Unternehmensseite.
 
+![moonshine-legal-de: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-legal-de/main/docs/images/legal-de.png)
+
 ## Funktionen
 
 - **Rechtstexte** Impressum, Datenschutzerklärung, AGB, Widerrufsbelehrung, Versandarten:
