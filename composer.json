@@ -1,0 +1,78 @@
+{
+    "name": "schilinskialexander/moonshine-legal-de",
+    "description": "Legal texts for German websites and shops, with checkout consents and withdrawal waiver for digital content",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "moonshine",
+        "legal",
+        "germany",
+        "imprint",
+        "privacy",
+        "shop"
+    ],
+    "homepage": "https://github.com/SchilinskiAlexander/moonshine-legal-de",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alexander Schilinski",
+            "email": "contact@schilinskialexander.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/SchilinskiAlexander/moonshine-legal-de/issues",
+        "source": "https://github.com/SchilinskiAlexander/moonshine-legal-de"
+    },
+    "require": {
+        "php": "^8.4",
+        "barryvdh/laravel-dompdf": "^3.1",
+        "moonshine/moonshine": "^5.0",
+        "schilinskialexander/moonshine-translatable": "^1.0",
+        "spatie/laravel-translatable": "^6.15"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.15",
+        "laravel/pint": "^1.27",
+        "orchestra/testbench": "^11.3",
+        "pestphp/pest": "^5.3",
+        "pestphp/pest-plugin-laravel": "^5.0",
+        "schilinskialexander/moonshine-shop": "^1.0"
+    },
+    "suggest": {
+        "schilinskialexander/moonshine-shop": "Checkout consents, withdrawal waiver and legal texts as PDF attached to the order confirmation"
+    },
+    "autoload": {
+        "psr-4": {
+            "SchilinskiAlexander\\MoonShineLegalDe\\": "src/",
+            "SchilinskiAlexander\\MoonShineLegalDe\\Database\\Factories\\": "database/factories/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "SchilinskiAlexander\\MoonShineLegalDe\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "SchilinskiAlexander\\MoonShineLegalDe\\Providers\\LegalDeServiceProvider"
+            ]
+        },
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    },
+    "scripts": {
+        "test": "pest",
+        "lint": "pint",
+        "analyse": "phpstan analyse --memory-limit=1G"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
